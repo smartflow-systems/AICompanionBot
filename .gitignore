@@ -227,3 +227,5 @@ lerna-debug.log*
 *.swo
 *~
 attached_assets/
+.next/
+next-env.d.ts

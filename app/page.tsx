@@ -1,6 +1,6 @@
 import { Metadata } from 'next'
 import { Suspense } from 'react'
-import DashboardApp from '@/components/DashboardApp'
+import DashboardApp from '../client/src/components/DashboardApp'
 
 export const metadata: Metadata = {
   title: 'SFS AutoBots - Build AI Bots That Scale Your E-Com Empire',
