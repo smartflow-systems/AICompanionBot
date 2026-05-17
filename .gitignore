@@ -229,3 +229,4 @@ lerna-debug.log*
 attached_assets/
 .next/
 next-env.d.ts
+.env.bak.*
